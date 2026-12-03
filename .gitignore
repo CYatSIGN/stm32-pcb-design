@@ -1,0 +1,8 @@
+# KiCad backup files
+*-backups/
+*.bak
+*.kicad_prl
+
+# Temporary files
+*.tmp
+*.lck
